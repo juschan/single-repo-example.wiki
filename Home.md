@@ -7,5 +7,6 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+* To help contributors (see below)
 
 [How to Contribute](https://github.com/pragmaticlearning/single-repo-example/wiki/How-to-Contribute)
